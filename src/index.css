@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 font-sans min-h-screen;
+}
+
+.card {
+  @apply bg-white/10 backdrop-blur-md rounded-2xl shadow-2xl p-6 border border-white/20 hover:bg-white/15 transition-all duration-300;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-300 font-semibold shadow-lg;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-white/10 text-white rounded-lg hover:bg-white/20 transition-all border border-white/20 font-medium;
+}
+
+* {
+  transition: all 0.3s ease;
+}
